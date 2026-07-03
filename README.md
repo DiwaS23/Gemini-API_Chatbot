@@ -95,7 +95,7 @@ git commit -m "Initial commit - Upgraded Premium Workspace"
 git branch -M main
 
 # Link remote origin
-git remote add origin https://github.com/DiwaS23/gemini-chatbot.git
+git remote add origin https://github.com/DiwaS23/Gemini-API_Chatbot.git
 
 # Push changes to remote origin
 git push -u origin main
